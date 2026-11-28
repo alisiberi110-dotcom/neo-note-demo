@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 891db14d753ec35408b5003f97ddca80, type: 3}
+  m_Name: 7
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  ballPoint: {x: 0.5, y: -2.5}
+  wallPoints:
+  - {x: -2, y: 3}
+  - {x: 2, y: 3}
+  - {x: 2, y: -3}
+  - {x: -2, y: -3}
+  - {x: -2, y: -2}
+  - {x: -1, y: -2}
+  - {x: -1, y: 0}
+  - {x: 0, y: 0}
+  - {x: 0, y: -2}
+  - {x: 1, y: -2}
+  - {x: 1, y: 2}
+  - {x: -2, y: 2}
+  itemSpawns:
+  - itemId: 4
+    spawnLocation: {x: -0.5, y: -0.3}
+    spawnRot: {x: 0, y: 0, z: 1, w: -0.00000004371139}
+  - itemId: 0
+    spawnLocation: {x: 1.5, y: 2}
+    spawnRot: {x: 0, y: 0, z: 1, w: -0.00000004371139}
+  - itemId: 0
+    spawnLocation: {x: 1.5, y: -2}
+    spawnRot: {x: 0, y: 0, z: 1, w: -0.00000004371139}
+  prefabSpawns:
+  - prefab: {fileID: 1512178898115585556, guid: 2e2206f9b7acd5f498ee3f397921561c, type: 3}
+    spawnLocation: {x: -0.8, y: 1.2}
+    spawnRot: {x: 0, y: 0, z: 0, w: 0}
+  notePatters: 0000000001000000
+  noteBlocks:
+  - itemId: 0
+    spawnLocation: {x: -1.5, y: -2.5}
+    spawnRot: {x: 0, y: 0, z: 0, w: 0}
+  - itemId: 1
+    spawnLocation: {x: -1.5, y: 2.5}
+    spawnRot: {x: 0, y: 0, z: 0, w: 1}
+  musicBoxIndex: 7
+  firstColorBg: 0

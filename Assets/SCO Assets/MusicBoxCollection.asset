@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44c3a7faa6e417046877c2f2bd7e2c3a, type: 3}
+  m_Name: MusicBoxCollection
+  m_EditorClassIdentifier: Assembly-CSharp::MusicBoxCollection
+  musicBoxes:
+  - {fileID: 11400000, guid: 7a282ce400310e14399f2747d5d67aca, type: 2}
+  - {fileID: 11400000, guid: 9aa7695f15efca5459e205b3e860c70b, type: 2}
+  - {fileID: 11400000, guid: fc9fb05da54192a4d9ea886575d24c35, type: 2}
+  - {fileID: 11400000, guid: 2e53f261cfdd90e478f36689510dbc8a, type: 2}
+  - {fileID: 11400000, guid: 9a6fa3a809ee74d4fbe12b39648e0741, type: 2}
+  - {fileID: 11400000, guid: 82bbe2905b4495d4ba82efd2107f8d75, type: 2}
+  - {fileID: 11400000, guid: 191afc49eae2bd3468685dbb11fdfaa3, type: 2}
+  - {fileID: 11400000, guid: f474dac61c5d5244bac263d6d99fb09c, type: 2}
+  - {fileID: 11400000, guid: 056261ab1baf77544948ffe9425983c3, type: 2}
+  - {fileID: 11400000, guid: 0a033e84c7ac62e418c959d9387f8386, type: 2}
+  - {fileID: 11400000, guid: ec75156911965d8468d5f4e9d2cbadbd, type: 2}
+  - {fileID: 11400000, guid: 372a04a335a9bbb4eaf8a6dcb503da4d, type: 2}
+  - {fileID: 11400000, guid: 178ea984b124b1f43be3623b6386adf1, type: 2}
+  - {fileID: 11400000, guid: 6dc65e9bfcaa4424a80b039446e4a0be, type: 2}
+  - {fileID: 11400000, guid: 7a2facd35a4e76f40b2f64724bc31141, type: 2}
+  - {fileID: 11400000, guid: b3cd891138f795e47acd60f9c7885985, type: 2}

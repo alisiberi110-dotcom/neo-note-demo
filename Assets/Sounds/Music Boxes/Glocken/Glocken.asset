@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10abe9d7e22e96146a7b53d8198fc810, type: 3}
+  m_Name: Glocken
+  m_EditorClassIdentifier: Assembly-CSharp::MusicBox
+  notes:
+  - {fileID: 8300000, guid: 5bbef145faa2a4e43a6bfd3ff3569615, type: 3}
+  - {fileID: 8300000, guid: e99b8a24df085044994d60c5545bd086, type: 3}
+  - {fileID: 8300000, guid: fa66f5bddfef94b47852490030f469cc, type: 3}
+  - {fileID: 8300000, guid: 3c44d35afd07b9948a1f863fdc32bd5d, type: 3}
+  - {fileID: 8300000, guid: 23026f24c44d4ad479991465a13d805a, type: 3}
+  - {fileID: 8300000, guid: 989e2d1cf2a08a841b674a2aeb3d0f5d, type: 3}
+  - {fileID: 8300000, guid: 5bbef145faa2a4e43a6bfd3ff3569615, type: 3}

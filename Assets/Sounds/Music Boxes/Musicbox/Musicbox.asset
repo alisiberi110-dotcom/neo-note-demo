@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10abe9d7e22e96146a7b53d8198fc810, type: 3}
+  m_Name: Musicbox
+  m_EditorClassIdentifier: Assembly-CSharp::MusicBox
+  notes:
+  - {fileID: 8300000, guid: ec201454bdb975e4ca7263c8c6ae6de3, type: 3}
+  - {fileID: 8300000, guid: bb8862458ef539a4bb5d65d747aaa7d7, type: 3}
+  - {fileID: 8300000, guid: 3b10eadbf0858f24e858b70a5cf63d2e, type: 3}
+  - {fileID: 8300000, guid: f1570382d187f2642ab9943ad75ad5f2, type: 3}
+  - {fileID: 8300000, guid: ea1a6555fcc0c8d4ab84d29031fd7f04, type: 3}
+  - {fileID: 8300000, guid: 9aa6850ccb87e20418a8739baa11d26e, type: 3}
+  - {fileID: 8300000, guid: 885e9033b08e45049aa2b6e19c50c189, type: 3}

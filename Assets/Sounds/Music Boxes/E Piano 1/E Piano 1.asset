@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10abe9d7e22e96146a7b53d8198fc810, type: 3}
+  m_Name: E Piano 1
+  m_EditorClassIdentifier: Assembly-CSharp::MusicBox
+  notes:
+  - {fileID: 8300000, guid: 9ad132824f16f2e40931d64dd24b7cec, type: 3}
+  - {fileID: 8300000, guid: a9cf280528fd76644934dd9489b42b66, type: 3}
+  - {fileID: 8300000, guid: 4e355d9529a9c0b4d8591b217f0d98da, type: 3}
+  - {fileID: 8300000, guid: f068ec433d4036649a32e47f80e45b52, type: 3}
+  - {fileID: 8300000, guid: 0af28d39e3c860241bfeb5f94086a3e1, type: 3}
+  - {fileID: 8300000, guid: 71e7eb374fbdffd4cacc2932d3b49a1a, type: 3}
+  - {fileID: 8300000, guid: 8caf35a6f0f271a469715bc6f00d2506, type: 3}

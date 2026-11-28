@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bce4d8347c9868f4b9200d7f3aa50a8c, type: 3}
+  m_Name: LevelDataCollection
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDataCollection
+  levelDatas:
+  - {fileID: 11400000, guid: ee6bba298a2c7874a988316867ef0783, type: 2}
+  - {fileID: 11400000, guid: bb6a38179116f6d4d9b59ba6ff3421df, type: 2}
+  - {fileID: 11400000, guid: c3e5f6efeb7860c47949462c5ab94d2a, type: 2}
+  - {fileID: 11400000, guid: c07b8bb9800f89147a2a5cb5a069b312, type: 2}
+  - {fileID: 11400000, guid: d376b0db18dfb3e41a33a9d1dbcbb8ad, type: 2}
+  - {fileID: 11400000, guid: 3c1195003c219ca4d859741c111569fc, type: 2}
+  - {fileID: 11400000, guid: 98267f305a9b3794a8561b7670645d78, type: 2}
+  currentLevelIndex: 6
+  lastLevelIndex: 6
+  itemPrefabs:
+  - {fileID: 4307363551138513270, guid: 14e9f90a959edbf4a97ef1d7a371f9f6, type: 3}
+  - {fileID: 4698402796439396054, guid: d2349c15c59130842914a2ad9ecc81e7, type: 3}
+  - {fileID: 6235787989553707987, guid: 6b181f762aae302469de9fa7a09d489c, type: 3}
+  - {fileID: 7254411231082658633, guid: 2063b6f9986e2a444a8c9452751bd138, type: 3}
+  - {fileID: 8219260958598362966, guid: f58b1cd342045ec46a69b664ed372a0f, type: 3}
+  musics:
+  - {fileID: 8300000, guid: d5ef3090dd655b24588475ecf87d30ac, type: 3}
+  - {fileID: 8300000, guid: c36f94b423c89cb44ba1d73d0f23518e, type: 3}
+  - {fileID: 8300000, guid: c3eca87ac86a9b44096655292c208322, type: 3}
+  - {fileID: 8300000, guid: b0292df8b52a5094fa981cba0d9947cc, type: 3}
+  - {fileID: 8300000, guid: 15b8ce58a4fccf949b744da1a2032039, type: 3}
+  - {fileID: 8300000, guid: 939a30c2966ca154e80a86a373dbf111, type: 3}
+  - {fileID: 8300000, guid: f0434e2b59f658e4e9eb0ca6d4598fc1, type: 3}
+  notePrefabs:
+  - {fileID: 562615195854757702, guid: 54613666736be93439612ea6aa080795, type: 3}
+  - {fileID: 3837524196582147748, guid: b1c69d1dfe76afb4fb648d580358916e, type: 3}
+  - {fileID: 5840702573427671902, guid: 90a9f1e1d2a8a6940a01217e58f8397f, type: 3}
+  - {fileID: 1154378836802910766, guid: 17ae3191a09c7d44191de0b329e2f209, type: 3}
+  - {fileID: 6418496170080942795, guid: 483152694ac4e4c4ea18d2d6edb8bc58, type: 3}
+  - {fileID: 7053894391472822785, guid: 73f191a4ef8d2224f887f80084a4acba, type: 3}
+  - {fileID: 5910896222695300385, guid: 502dff5d24e2f9242b3f28e27a93678e, type: 3}
+  noteSpriteColorBlock:
+  - color: {r: 0, g: 1, b: 0.06666667, a: 1}
+    sprite: {fileID: -37589864, guid: 8ad3aa17fa4a4f24b9f8b2b9594046a7, type: 3}
+  - color: {r: 0, g: 1, b: 0.9803922, a: 1}
+    sprite: {fileID: -1649669319220892291, guid: 8ad3aa17fa4a4f24b9f8b2b9594046a7, type: 3}
+  - color: {r: 1, g: 0.75294125, b: 0, a: 1}
+    sprite: {fileID: -486158048, guid: 8ad3aa17fa4a4f24b9f8b2b9594046a7, type: 3}
+  - color: {r: 1, g: 0.98823535, b: 0, a: 1}
+    sprite: {fileID: -1776042446, guid: 8ad3aa17fa4a4f24b9f8b2b9594046a7, type: 3}
+  - color: {r: 1, g: 0.03137255, b: 0.04705883, a: 1}
+    sprite: {fileID: -438331663, guid: 8ad3aa17fa4a4f24b9f8b2b9594046a7, type: 3}
+  - color: {r: 1, g: 1, b: 1, a: 1}
+    sprite: {fileID: -16492124, guid: 8ad3aa17fa4a4f24b9f8b2b9594046a7, type: 3}
+  - color: {r: 0.95294124, g: 0.003921569, b: 0.9960785, a: 1}
+    sprite: {fileID: -1900865372, guid: 8ad3aa17fa4a4f24b9f8b2b9594046a7, type: 3}
+  ballSkins:
+  - {fileID: -1253163758896991326, guid: d457948ff23a2d64db17f3b2c2a08459, type: 3}
+  - {fileID: -6647215696535792716, guid: ce77e21a63ee3314dba9f989941d440a, type: 3}
+  - {fileID: -1253163758896991326, guid: cc79ac784029b9c47b6a59ce636f930f, type: 3}
+  - {fileID: 7205079267559597538, guid: d69411ba5aa57804cb42d97f98311f40, type: 3}
+  SFXSilentMode: 0
+  MusicSilentMode: 0

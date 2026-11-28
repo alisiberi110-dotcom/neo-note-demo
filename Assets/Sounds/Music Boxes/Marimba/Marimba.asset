@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10abe9d7e22e96146a7b53d8198fc810, type: 3}
+  m_Name: Marimba
+  m_EditorClassIdentifier: Assembly-CSharp::MusicBox
+  notes:
+  - {fileID: 8300000, guid: 3e801a023a555ad439af04e794ea01cf, type: 3}
+  - {fileID: 8300000, guid: d5a95802cb4ac1544b616dd071675b34, type: 3}
+  - {fileID: 8300000, guid: 8032419d689c44443951860d3641abc5, type: 3}
+  - {fileID: 8300000, guid: 051387cf2ed1cdb48a1c8a4f538e398c, type: 3}
+  - {fileID: 8300000, guid: 979a81d15eb527540a9fa3ff8785bbc0, type: 3}
+  - {fileID: 8300000, guid: 4600ff75dbce1e14dba59d9cfbf15132, type: 3}
+  - {fileID: 8300000, guid: 4a7e0c2810b4f724992959e221f1b8fe, type: 3}

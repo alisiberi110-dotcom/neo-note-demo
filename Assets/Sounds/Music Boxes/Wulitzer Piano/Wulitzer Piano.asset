@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10abe9d7e22e96146a7b53d8198fc810, type: 3}
+  m_Name: Wulitzer Piano
+  m_EditorClassIdentifier: Assembly-CSharp::MusicBox
+  notes:
+  - {fileID: 8300000, guid: 6c062de033c02d649af2d6ad7350881c, type: 3}
+  - {fileID: 8300000, guid: ad3d35cc46ee7e842abd2adb734b9781, type: 3}
+  - {fileID: 8300000, guid: b4d0af08ac39f9d4f83ecbc32ec0ad22, type: 3}
+  - {fileID: 8300000, guid: bdee8ee124189ae40bb94aa48efffb4b, type: 3}
+  - {fileID: 8300000, guid: a75227866dd25484b9e98863f01b6fed, type: 3}
+  - {fileID: 8300000, guid: 592f621feeadfad42b5710f76a393caa, type: 3}
+  - {fileID: 8300000, guid: 0a205b653a1839d4283ce670a871badf, type: 3}

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10abe9d7e22e96146a7b53d8198fc810, type: 3}
+  m_Name: Banjo
+  m_EditorClassIdentifier: Assembly-CSharp::MusicBox
+  notes:
+  - {fileID: 8300000, guid: 763fb5e69f787744da29c6dc896f310f, type: 3}
+  - {fileID: 8300000, guid: 9bd12d10d36456d4c821dd536d4890cd, type: 3}
+  - {fileID: 8300000, guid: 4976953e2a7e9f540a24ccc3f4fae4cf, type: 3}
+  - {fileID: 8300000, guid: 7ad044ba9157b934e832a358260e4bb6, type: 3}
+  - {fileID: 8300000, guid: 9791011b902ff32439672bea9154fa4a, type: 3}
+  - {fileID: 8300000, guid: f266824a37b177a47b0e7ca4df56ccd6, type: 3}
+  - {fileID: 8300000, guid: 9791011b902ff32439672bea9154fa4a, type: 3}
